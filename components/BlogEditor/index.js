@@ -18,6 +18,7 @@ const BlogEditor = ({ post, close, refresh }) => {
     image: post.image,
   });
 
+
   const savePost = async () => {
     if (process.env.NODE_ENV === "development") {
       await fetch("/api/blog/edit", {
